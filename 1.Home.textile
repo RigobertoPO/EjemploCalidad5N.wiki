@@ -9,5 +9,3 @@ Desarrollo, en pruebas, estable, etc.
 
 ### Enlaces rápidos: 
 Documentación, issues, contribución.
-
-<img src="https://github.com/RigobertoPO/EjemploCalidad5N/blob/main/assets/Coche%20De%20Madera.jpg" alt="Un gato" width="300" />
